@@ -1,0 +1,31 @@
+{
+  "package_id": "com.torpedas.tapeglass",
+  "edition": "202601",
+  "name": "TapeGlass",
+  "version": "1.0.0",
+  "min_sdk_version": "0.0.16",
+  "tagline": "Live Exchange Tape & Paper Trading HUD for Even G2",
+  "description": "Glanceable Binance live market tape, 4-bit monochrome sparkline charts, 1-tap paper trading & spot-to-margin transfers, G2 voice commands, and Telegram trade alerts.",
+  "entrypoint": "index.html",
+  "permissions": [
+    {
+      "name": "network",
+      "desc": "Fetch live public market prices and 1h candlestick data from Binance and send optional user-configured Telegram trade summaries.",
+      "whitelist": [
+        "https://api.binance.com",
+        "https://api.telegram.org"
+      ]
+    },
+    {
+      "name": "g2-microphone",
+      "desc": "Capture short hands-free trading voice commands on Even G2 glasses for 1-tap confirmation."
+    },
+    {
+      "name": "phone-microphone",
+      "desc": "Capture fallback voice commands via companion phone microphone."
+    }
+  ],
+  "supported_languages": [
+    "en"
+  ]
+}

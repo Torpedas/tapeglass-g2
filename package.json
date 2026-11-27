@@ -1,0 +1,34 @@
+{
+  "name": "tapeglass-g2",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "TapeGlass — Real-Time Exchange Tape, Paper Execution & Telegram Trade HUD for Even Realities G2 Smart Glasses",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test:types": "tsc --noEmit",
+    "test:unit": "npx esbuild src/core/engine.test.ts --bundle --platform=node --format=esm --outfile=dist-test/engine.test.mjs && node --test dist-test/engine.test.mjs",
+    "pack:ehpk": "npx evenhub pack app.json dist -o tapeglass.ehpk --sdk-ver 0.0.16",
+    "verify": "npm run test:types && npm run test:unit && npm run build"
+  },
+  "dependencies": {
+    "@evenrealities/even_hub_sdk": "^0.0.16",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@evenrealities/evenhub-cli": "^0.2.0",
+    "@tailwindcss/vite": "^4.1.0",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.5.0",
+    "esbuild": "^0.25.0",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.8.0",
+    "vite": "^6.3.0"
+  }
+}
